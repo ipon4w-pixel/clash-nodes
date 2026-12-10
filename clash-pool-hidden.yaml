@@ -118,6 +118,7 @@ proxy-groups:
       - 🇹🇼 TW-隐身
       - 🇬🇧 GB-隐身
       - 🚀 节点选择
+      - DIRECT
     url: http://www.gstatic.com/generate_204
     interval: 300
   - name: 🚀 节点选择
@@ -150,18 +151,23 @@ proxy-groups:
     tolerance: 50
 
 rules:
-  # 本地/内网（不可能走代理）
+  # 本地/内网
   - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
   - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
   - IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
   - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
   - GEOIP,PRIVATE,DIRECT,no-resolve
-  # DC 适配（勿删）：模型 API 直连
+  # DC 生命线：模型 API 必须直连（走节点会一直重试、对话框发不出去）
   - DOMAIN-SUFFIX,opencode.ai,DIRECT
   - DOMAIN-SUFFIX,models.opencode.ai,DIRECT
   - DOMAIN-SUFFIX,deepseek.com,DIRECT
-  # 国内流量 → 隐形出口（伪装，优先质量好的节点）
-  - GEOSITE,CN,🀄 隐形出口
-  - GEOIP,CN,🀄 隐形出口
-  # 需要外网加速的 → 自动选优
-  - MATCH,🚀 节点选择
+  - DOMAIN-SUFFIX,api.deepseek.com,DIRECT
+  # 订阅/仓库/镜像（隐藏模式下也要能拉配置、推备份）
+  - DOMAIN-SUFFIX,raw.githubusercontent.com,DIRECT
+  - DOMAIN-SUFFIX,github.com,DIRECT
+  - DOMAIN-SUFFIX,githubusercontent.com,DIRECT
+  - DOMAIN-SUFFIX,cdn.jsdelivr.net,DIRECT
+  - DOMAIN-SUFFIX,gh-proxy.com,DIRECT
+  - DOMAIN-SUFFIX,clash-pool.pages.dev,DIRECT
+  # 其余一律隐藏（节点全挂时 fallback 自动回直连，保证不断网）
+  - MATCH,🀄 隐形出口
