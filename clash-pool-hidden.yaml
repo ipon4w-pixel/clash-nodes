@@ -151,23 +151,32 @@ proxy-groups:
     tolerance: 50
 
 rules:
-  # 本地/内网
+  # 本地/内网（含 IPv6 回环，否则 localhost 走 ::1 会被吃）
   - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
   - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
   - IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
   - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
+  - IP-CIDR6,::1/128,DIRECT,no-resolve
   - GEOIP,PRIVATE,DIRECT,no-resolve
-  # DC 生命线：模型 API 必须直连（走节点会一直重试、对话框发不出去）
+  # DC 生命线：AI 线路必须直连（走任何节点都会重试/挂起）
+  # 用 KEYWORD + SUFFIX 双保险：任何子域/变体（opencode.ai、models.opencode.ai、api.* ...）都直连
+  - DOMAIN-KEYWORD,opencode,DIRECT
   - DOMAIN-SUFFIX,opencode.ai,DIRECT
   - DOMAIN-SUFFIX,models.opencode.ai,DIRECT
+  - DOMAIN-KEYWORD,deepseek,DIRECT
   - DOMAIN-SUFFIX,deepseek.com,DIRECT
   - DOMAIN-SUFFIX,api.deepseek.com,DIRECT
-  # 订阅/仓库/镜像（隐藏模式下也要能拉配置、推备份）
+  # 可信直连：订阅/仓库/镜像（隐藏模式下也要能拉配置、推备份）
   - DOMAIN-SUFFIX,raw.githubusercontent.com,DIRECT
-  - DOMAIN-SUFFIX,github.com,DIRECT
   - DOMAIN-SUFFIX,githubusercontent.com,DIRECT
+  - DOMAIN-SUFFIX,objects.githubusercontent.com,DIRECT
+  - DOMAIN-SUFFIX,codeload.github.com,DIRECT
+  - DOMAIN-SUFFIX,github.com,DIRECT
   - DOMAIN-SUFFIX,cdn.jsdelivr.net,DIRECT
   - DOMAIN-SUFFIX,gh-proxy.com,DIRECT
   - DOMAIN-SUFFIX,clash-pool.pages.dev,DIRECT
-  # 其余一律隐藏（节点全挂时 fallback 自动回直连，保证不断网）
-  - MATCH,🀄 隐形出口
+  # 可直连的国内流量 → 隐藏出口（TW/GB，节点全挂自动回直连）
+  - GEOSITE,CN,🀄 隐形出口
+  - GEOIP,CN,🀄 隐形出口
+  # 不可直连的（外网）→ 外网自动选优节点
+  - MATCH,🚀 节点选择
