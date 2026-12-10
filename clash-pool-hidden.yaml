@@ -123,7 +123,17 @@ proxy-groups:
   - name: 🚀 节点选择
     type: fallback
     proxies:
-      - ♻️ 自动选择
+      - 🇦🇺 VLESS-01 | verified
+      - 🇫🇷 SS-02 | verified
+      - 🇫🇷 SS-03 | verified
+      - 🇫🇷 SS-06 | verified
+      - 🇫🇷 SS-08 | verified
+      - 🇫🇷 SS-10 | verified
+      - 🇫🇷 SS-11 | verified
+      - 🌐 SS-04 | daily_free_v
+      - 🌐 SS-05 | daily_free_v
+      - 🌐 SS-07 | daily_free_v
+      - 🌐 SS-09 | daily_free_v
       - DIRECT
     url: http://www.gstatic.com/generate_204
     interval: 300
@@ -138,14 +148,14 @@ proxy-groups:
       - 🇦🇺 VLESS-01 | verified
       - 🇫🇷 SS-02 | verified
       - 🇫🇷 SS-03 | verified
-      - 🌐 SS-04 | daily_free_v
-      - 🌐 SS-05 | daily_free_v
       - 🇫🇷 SS-06 | verified
-      - 🌐 SS-07 | daily_free_v
       - 🇫🇷 SS-08 | verified
-      - 🌐 SS-09 | daily_free_v
       - 🇫🇷 SS-10 | verified
       - 🇫🇷 SS-11 | verified
+      - 🌐 SS-04 | daily_free_v
+      - 🌐 SS-05 | daily_free_v
+      - 🌐 SS-07 | daily_free_v
+      - 🌐 SS-09 | daily_free_v
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
