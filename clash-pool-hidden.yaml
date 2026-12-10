@@ -117,16 +117,16 @@ proxy-groups:
     proxies:
       - 🇹🇼 TW-隐身
       - 🇬🇧 GB-隐身
-      - 🚀 节点选择
       - DIRECT
     url: http://www.gstatic.com/generate_204
     interval: 300
   - name: 🚀 节点选择
-    type: select
+    type: fallback
     proxies:
-      - 🛟 兜底直连
       - ♻️ 自动选择
       - DIRECT
+    url: http://www.gstatic.com/generate_204
+    interval: 300
   - name: 🛟 兜底直连
     type: select
     proxies:
