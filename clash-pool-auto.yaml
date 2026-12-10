@@ -148,6 +148,7 @@ proxy-groups:
     url: http://www.gstatic.com/generate_204
     interval: 300
     tolerance: 50
+
 rules:
   # 本地/内网（不可能走代理）
   - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
@@ -155,7 +156,7 @@ rules:
   - IP-CIDR,172.16.0.0/12,DIRECT,no-resolve
   - IP-CIDR,192.168.0.0/16,DIRECT,no-resolve
   - GEOIP,PRIVATE,DIRECT,no-resolve
-  # DC 适配（2026-12-10 实测）：模型 API 必须直连，否则开着 VPN 会一直重试、对话中断
+  # DC 适配（勿删）：模型 API 直连
   - DOMAIN-SUFFIX,opencode.ai,DIRECT
   - DOMAIN-SUFFIX,models.opencode.ai,DIRECT
   - DOMAIN-SUFFIX,deepseek.com,DIRECT
