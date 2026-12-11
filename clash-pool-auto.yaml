@@ -295,6 +295,44 @@ rules:
   - DOMAIN-KEYWORD,deepseek,DIRECT
   - DOMAIN-SUFFIX,deepseek.com,DIRECT
   - DOMAIN-SUFFIX,api.deepseek.com,DIRECT
+  # DC 官方：插件市场 / 包管理 / 文档站 / 更新检查
+  - DOMAIN-SUFFIX,npmjs.org,DIRECT
+  - DOMAIN-SUFFIX,npmjs.com,DIRECT
+  - DOMAIN-SUFFIX,registry.npmmirror.com,DIRECT
+  - DOMAIN-SUFFIX,dsh.works,DIRECT
+  - DOMAIN-SUFFIX,dsh.so,DIRECT
+  - DOMAIN-SUFFIX,deepseek.com,DIRECT
+  - DOMAIN-SUFFIX,api.deepseek.com,DIRECT
+  - DOMAIN-SUFFIX,opencode.ai,DIRECT
+  - DOMAIN-SUFFIX,models.opencode.ai,DIRECT
+  - DOMAIN-SUFFIX,github.com,DIRECT
+  - DOMAIN-SUFFIX,api.github.com,DIRECT
+  - DOMAIN-SUFFIX,githubusercontent.com,DIRECT
+  - DOMAIN-SUFFIX,raw.githubusercontent.com,DIRECT
+  - DOMAIN-SUFFIX,objects.githubusercontent.com,DIRECT
+  - DOMAIN-SUFFIX,codeload.github.com,DIRECT
+  - DOMAIN-SUFFIX,githubassets.com,DIRECT
+  - DOMAIN-SUFFIX,cdn.jsdelivr.net,DIRECT
+  - DOMAIN-SUFFIX,data.jsdelivr.com,DIRECT
+  - DOMAIN-SUFFIX,purge.jsdelivr.net,DIRECT
+  - DOMAIN-SUFFIX,clash-pool.pages.dev,DIRECT
+  - DOMAIN-SUFFIX,gh-proxy.com,DIRECT
+  # 开发/依赖源：国内镜像 + 官方（Linux 环境、Python、Debian、Maven、Gradle、Android SDK）
+  - DOMAIN-SUFFIX,mirrors.tuna.tsinghua.edu.cn,DIRECT
+  - DOMAIN-SUFFIX,mirrors.aliyun.com,DIRECT
+  - DOMAIN-SUFFIX,mirrors.ustc.edu.cn,DIRECT
+  - DOMAIN-SUFFIX,mirrors.cloud.tencent.com,DIRECT
+  - DOMAIN-SUFFIX,maven.aliyun.com,DIRECT
+  - DOMAIN-SUFFIX,pypi.tuna.tsinghua.edu.cn,DIRECT
+  - DOMAIN-SUFFIX,pypi.org,DIRECT
+  - DOMAIN-SUFFIX,files.pythonhosted.org,DIRECT
+  - DOMAIN-SUFFIX,deb.debian.org,DIRECT
+  - DOMAIN-SUFFIX,dl.google.com,DIRECT
+  - DOMAIN-SUFFIX,maven.google.com,DIRECT
+  - DOMAIN-SUFFIX,repo.maven.apache.org,DIRECT
+  - DOMAIN-SUFFIX,repo1.maven.org,DIRECT
+  - DOMAIN-SUFFIX,services.gradle.org,DIRECT
+  - DOMAIN-SUFFIX,plugins.gradle.org,DIRECT
   # 可信直连：订阅/仓库/镜像
   - DOMAIN-SUFFIX,raw.githubusercontent.com,DIRECT
   - DOMAIN-SUFFIX,githubusercontent.com,DIRECT
