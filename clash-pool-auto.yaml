@@ -267,14 +267,13 @@ rules:
   - IP-CIDR6,::1/128,DIRECT,no-resolve
   - GEOIP,PRIVATE,DIRECT,no-resolve
   # DC 生命线：AI 线路必须直连（走任何节点都会重试/挂起）
-  # 用 KEYWORD + SUFFIX 双保险：任何子域/变体（opencode.ai、models.opencode.ai、api.* ...）都直连
   - DOMAIN-KEYWORD,opencode,DIRECT
   - DOMAIN-SUFFIX,opencode.ai,DIRECT
   - DOMAIN-SUFFIX,models.opencode.ai,DIRECT
   - DOMAIN-KEYWORD,deepseek,DIRECT
   - DOMAIN-SUFFIX,deepseek.com,DIRECT
   - DOMAIN-SUFFIX,api.deepseek.com,DIRECT
-  # 可信直连：订阅/仓库/镜像（隐藏模式下也要能拉配置、推备份）
+  # 可信直连：订阅/仓库/镜像
   - DOMAIN-SUFFIX,raw.githubusercontent.com,DIRECT
   - DOMAIN-SUFFIX,githubusercontent.com,DIRECT
   - DOMAIN-SUFFIX,objects.githubusercontent.com,DIRECT
@@ -283,7 +282,7 @@ rules:
   - DOMAIN-SUFFIX,cdn.jsdelivr.net,DIRECT
   - DOMAIN-SUFFIX,gh-proxy.com,DIRECT
   - DOMAIN-SUFFIX,clash-pool.pages.dev,DIRECT
-  # 腾讯系直连（微信发图/视频、王者荣耀、QQ、腾讯云/CDN）——2026-12-11 用户要求
+  # 腾讯系直连（微信发图/视频、王者荣耀、QQ、腾讯云）——2026-12-11 用户要求
   - DOMAIN-SUFFIX,qq.com,DIRECT
   - DOMAIN-SUFFIX,tencent.com,DIRECT
   - DOMAIN-SUFFIX,tencent.cn,DIRECT
@@ -301,6 +300,233 @@ rules:
   - DOMAIN-SUFFIX,weiyun.com,DIRECT
   - DOMAIN-SUFFIX,tenpay.com,DIRECT
   - DOMAIN-SUFFIX,mmstat.com,DIRECT
+  # 隐藏名单（016.vc 平台可达地址；改 ~/.dsh/clash/hidden-list.txt 后重跑）
+  - DOMAIN-SUFFIX,016.vc,🀄 隐形出口
+  - DOMAIN-SUFFIX,zlgjeei.top,🀄 隐形出口
+  - DOMAIN-SUFFIX,jgqvji.com,🀄 隐形出口
+  - DOMAIN-SUFFIX,tckqxx.com,🀄 隐形出口
+  - IP-CIDR,23.235.189.132/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,23.248.214.19/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,23.248.241.98/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,23.248.241.99/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,23.248.241.100/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,23.248.241.101/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,23.248.241.102/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,23.248.241.103/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,23.248.241.104/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,23.248.241.105/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,23.248.241.106/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,23.248.241.107/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,23.248.241.108/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,23.248.241.109/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,23.248.241.110/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,23.248.241.111/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,23.248.241.112/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,23.248.241.113/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,23.248.241.114/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,23.248.241.115/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,23.248.241.116/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,23.248.241.117/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,23.248.241.118/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,23.248.241.119/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,23.248.241.120/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,23.248.241.121/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,23.248.241.122/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,23.248.241.123/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,23.248.241.124/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,23.248.241.125/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,23.248.241.126/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,38.190.192.80/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,38.190.230.200/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.240.239.225/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.240.239.226/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.240.239.227/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.240.239.228/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.240.239.229/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.240.239.230/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.240.239.231/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.240.239.232/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.240.239.233/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.240.239.234/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.240.239.235/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.240.239.236/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.240.239.237/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.240.239.238/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.240.239.239/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.240.239.240/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.240.239.241/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.240.239.242/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.240.239.243/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.240.239.244/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.240.239.245/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.240.239.246/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.240.239.247/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.240.239.248/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.240.239.249/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.240.239.250/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.240.239.251/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.240.239.252/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.240.239.253/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.240.239.254/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.188.130/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.188.131/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.188.132/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.188.133/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.188.134/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.188.135/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.188.136/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.188.137/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.188.138/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.188.139/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.188.140/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.188.141/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.188.142/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.188.143/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.188.144/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.188.145/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.188.146/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.188.147/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.188.148/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.188.149/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.188.150/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.188.151/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.188.152/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.188.153/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.188.154/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.188.155/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.188.156/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.188.157/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.188.158/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.191.130/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.191.131/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.191.132/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.191.133/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.191.134/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.191.135/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.191.136/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.191.137/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.191.138/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.191.139/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.191.140/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.191.141/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.191.142/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.191.143/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.191.144/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.191.145/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.191.146/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.191.147/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.191.148/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.191.149/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.191.150/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.191.151/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.191.152/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.191.153/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.191.154/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.191.155/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.191.156/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.191.157/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,43.243.191.158/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,45.85.76.45/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,45.221.118.53/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,93.177.77.68/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,93.177.77.145/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,93.177.77.161/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,102.134.34.166/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.37.3.162/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.37.3.163/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.37.3.164/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.37.3.165/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.37.3.166/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.37.3.167/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.37.3.168/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.37.3.169/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.37.3.170/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.37.3.171/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.37.3.172/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.37.3.173/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.37.3.174/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.37.3.175/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.37.3.176/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.37.3.177/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.37.3.178/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.37.3.179/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.37.3.180/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.37.3.181/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.37.3.182/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.37.3.183/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.37.3.184/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.37.3.185/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.37.3.186/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.37.3.187/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.37.3.188/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.37.3.189/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.37.3.190/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.54.60.123/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.54.60.124/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.54.60.125/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,103.54.60.126/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,109.206.244.75/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,149.30.160.146/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,149.30.163.228/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,149.30.165.27/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,154.23.153.186/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,154.23.155.163/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,154.26.201.139/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,154.217.237.3/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,154.220.92.136/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.63.129/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.63.130/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.63.131/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.63.132/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.63.133/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.63.134/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.63.135/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.63.136/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.63.137/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.63.138/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.63.139/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.63.140/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.63.141/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.63.142/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.63.143/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.63.144/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.63.145/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.63.146/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.63.147/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.63.148/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.63.149/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.63.150/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.63.151/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.63.152/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.63.153/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.63.154/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.63.155/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.63.156/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.63.157/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.63.158/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.237.161/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.237.162/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.237.163/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.237.164/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.237.165/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.237.166/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.237.167/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.237.168/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.237.169/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.237.170/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.237.171/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.237.172/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.237.173/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.237.174/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.237.175/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.237.176/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.237.177/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.237.178/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.237.179/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.234.255.34/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,156.244.72.29/32,🀄 隐形出口,no-resolve
+  - IP-CIDR,203.160.54.235/32,🀄 隐形出口,no-resolve
+  # 以下为 pool.yaml 原全量规则
   - DOMAIN-SUFFIX,opencode.ai,🎯 全球直连
   - DOMAIN-KEYWORD,opencode,🎯 全球直连
   - DOMAIN,localhost,🎯 全球直连
