@@ -365,6 +365,8 @@ rules:
   - DOMAIN-SUFFIX,zlgjeei.top,🀄 隐形出口
   - DOMAIN-SUFFIX,jgqvji.com,🀄 隐形出口
   - DOMAIN-SUFFIX,tckqxx.com,🀄 隐形出口
+  - DOMAIN-SUFFIX,aigc.sarl,🀄 隐形出口
+  - DOMAIN-KEYWORD,aigc.sarl,🀄 隐形出口
   - IP-CIDR,23.235.189.132/32,🀄 隐形出口,no-resolve
   - IP-CIDR,23.248.214.19/32,🀄 隐形出口,no-resolve
   - IP-CIDR,23.248.241.98/32,🀄 隐形出口,no-resolve
