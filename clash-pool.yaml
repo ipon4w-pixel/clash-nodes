@@ -5,40 +5,38 @@ mode: Rule
 log-level: info
 external-controller: 127.0.0.1:9090
 proxies:
-  - name: 🇹🇼 TW-隐身
-    type: anytls
-    server: rtifgjdr.df6h451rh.xin
-    port: 443
-    password: 2902c46c8493
+  - alterId: 0
+    cipher: auto
+    http-opts:
+      headers:
+        Host:
+          - down-cdn.dingtalk.com
+      path:
+        - /x
+    name: 🇺🇸 VMESS-01 | daily_free_v
+    network: http
+    port: 52080
+    server: 172.245.106.236
+    sub_tag: B007-260618
+    type: vmess
     udp: true
-    skip-cert-verify: true
-  - name: 🇬🇧 GB-隐身
-    type: http
-    server: 185.164.138.156
-    port: 443
-    tls: true
-    skip-cert-verify: true
-  - client-fingerprint: firefox
-    name: 🇦🇺 VLESS-01 | verified
-    network: xhttp
-    port: 443
-    server: 193.160.208.240
-    servername: 193.160.208.240
-    tls: true
-    type: vless
+    uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+    xudp: true
+    packet-encoding: xudp
+  - alpn:
+      - h3
+    name: 🇺🇸 TUIC-02 | daily_free_v
+    password: alvin9999.com
+    port: 33556
+    server: 198.247.70.193
+    sni: quick2.634570.xyz
+    sub_tag: M003-260806
+    type: tuic
     udp: true
-    uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-    xhttp-opts:
-      mode: auto
-      path: /assets/twru01/
-  - cipher: aes-256-gcm
-    name: 🇫🇷 SS-02 | verified
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 202.50.253.81
-    sub_tag: A004-260618
-    type: ss
-    udp: true
+    uuid: 4aa8b639-21ab-45df-acf3-1b9f9a605e35
+    congestion-controller: cubic
+    udp-relay-mode: native
+    version: 5
   - cipher: aes-256-gcm
     name: 🇫🇷 SS-03 | verified
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -48,55 +46,7 @@ proxies:
     type: ss
     udp: true
   - cipher: aes-256-gcm
-    name: 🌐 SS-04 | daily_free_v
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 202.50.253.27
-    sub_tag: B007-260618
-    type: ss
-    udp: true
-  - cipher: aes-256-gcm
-    name: 🌐 SS-05 | daily_free_v
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 202.50.253.18
-    sub_tag: B007-260618
-    type: ss
-    udp: true
-  - cipher: aes-256-gcm
-    name: 🇫🇷 SS-06 | verified
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 202.50.253.36
-    sub_tag: B007-260618
-    type: ss
-    udp: true
-  - cipher: aes-256-gcm
-    name: 🌐 SS-07 | daily_free_v
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 202.50.253.72
-    sub_tag: A004-260618
-    type: ss
-    udp: true
-  - cipher: aes-256-gcm
-    name: 🇫🇷 SS-08 | verified
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 202.50.253.90
-    sub_tag: C001-260618
-    type: ss
-    udp: true
-  - cipher: aes-256-gcm
-    name: 🌐 SS-09 | daily_free_v
-    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-    port: 19999
-    server: 202.50.253.99
-    sub_tag: A004-260618
-    type: ss
-    udp: true
-  - cipher: aes-256-gcm
-    name: 🇫🇷 SS-10 | verified
+    name: 🇫🇷 SS-04 | verified
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 202.50.253.63
@@ -104,22 +54,165 @@ proxies:
     type: ss
     udp: true
   - cipher: aes-256-gcm
-    name: 🇫🇷 SS-11 | verified
+    name: 🇫🇷 SS-05 | verified
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 202.50.253.90
+    sub_tag: C001-260618
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: 🇫🇷 SS-06 | pool
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 202.50.253.72
+    sub_tag: A004-260618
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: 🇫🇷 SS-07 | pool
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 202.50.253.27
+    sub_tag: B007-260618
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: 🇫🇷 SS-08 | pool
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 202.50.253.18
+    sub_tag: B007-260618
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: 🇫🇷 SS-09 | verified
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 202.50.253.36
+    sub_tag: B007-260618
+    type: ss
+    udp: true
+  - cipher: aes-256-gcm
+    name: 🇫🇷 SS-10 | verified
     password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
     port: 19999
     server: 202.50.253.45
     sub_tag: A004-260618
     type: ss
     udp: true
+  - cipher: aes-256-gcm
+    name: 🇫🇷 SS-11 | verified
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 202.50.253.81
+    sub_tag: A004-260618
+    type: ss
+    udp: true
+  - client-fingerprint: firefox
+    encryption: none
+    grpc-opts:
+      grpc-service-name: 27275890f08a
+    name: 🇺🇸 VLESS-12 | daily_free_v
+    network: grpc
+    port: 443
+    reality-opts:
+      public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
+      short-id: 28b99a1914c6d218
+    server: 196.196.148.234
+    sub_tag: F003-260618
+    tls: true
+    type: vless
+    udp: true
+    uuid: 45e66283-51ea-4184-8104-bef27b73b989
+    xudp: true
+    packet-encoding: xudp
+    servername: a67a39g.us12.safetunn.shop
+  - client-fingerprint: chrome
+    name: 🇩🇪 TROJAN-13 | daily_free_v
+    network: tcp
+    password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+    port: 20003
+    server: sclass-c2.catcat321.com
+    skip-cert-verify: false
+    sni: hk.catxstar.com
+    sub_tag: B006-260618
+    type: trojan
+    udp: true
+  - cipher: aes-256-gcm
+    name: 🇫🇷 SS-14 | pool
+    password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+    port: 19999
+    server: 202.50.253.99
+    sub_tag: A004-260618
+    type: ss
+    udp: true
+  - client-fingerprint: firefox
+    flow: xtls-rprx-vision
+    name: 🇳🇱 VLESS-15 | daily_free_v
+    network: tcp
+    port: 8443
+    server: 165.231.104.218
+    sub_tag: M003-260806
+    tls: true
+    type: vless
+    udp: true
+    uuid: 5524a128-0265-49bb-9e9f-98d2b226b7bb
+    xudp: true
+    packet-encoding: xudp
+    servername: api-v2.adhara.gripe
+  - alpn:
+      - h3
+    auth-str: dongtaiwang.com
+    down: '55'
+    name: 🇺🇸 HYSTERIA-16 | daily_free_v
+    password: dongtaiwang.com
+    port: 11008
+    server: 38.6.222.132
+    servername: bing.com
+    skip-cert-verify: true
+    sni: bing.com
+    sub_tag: R002-260618
+    type: hysteria
+    up: '11'
+    x-toolall-mihomo: true
+    udp: true
+  - client-fingerprint: firefox
+    name: 🌐 VLESS-17 | daily_free_v
+    network: tcp
+    port: 443
+    reality-opts:
+      public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+      short-id: 5d790b096b251cd7
+    server: 196.196.148.227
+    sub_tag: A001-260618
+    tls: true
+    type: vless
+    udp: true
+    uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+    xudp: true
+    packet-encoding: xudp
+    servername: 6d0d3ct.se5.h1clayd.shop
+  - client-fingerprint: firefox
+    encryption: none
+    name: 🇳🇱 VLESS-18 | daily_free_v
+    network: xhttp
+    port: 443
+    reality-opts:
+      public-key: 9hv51kDf_B2pB8ngeWb_Pjgcm9FazlEQbTwAE0-UH18
+      short-id: 316b961d2852d759
+    server: 164.5.225.144
+    sub_tag: K001-260618
+    tls: true
+    type: vless
+    udp: true
+    uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+    xhttp-opts:
+      path: /62dd00a41072
+    xudp: true
+    packet-encoding: xudp
+    servername: ba59b8x.nl9.hopnode.icu
 proxy-groups:
-  - name: 🀄 隐形出口
-    type: fallback
-    proxies:
-      - 🇹🇼 TW-隐身
-      - 🇬🇧 GB-隐身
-      - 🎯 全球直连
-    url: http://www.gstatic.com/generate_204
-    interval: 300
   - name: 🛟 兜底直连
     type: select
     proxies:
@@ -128,17 +221,35 @@ proxy-groups:
   - name: ♻️ 自动选择
     type: url-test
     proxies:
-      - 🇦🇺 VLESS-01 | verified
-      - 🇫🇷 SS-02 | verified
+      - 🇺🇸 VMESS-01 | daily_free_v
+      - 🇺🇸 TUIC-02 | daily_free_v
       - 🇫🇷 SS-03 | verified
-      - 🌐 SS-04 | daily_free_v
-      - 🌐 SS-05 | daily_free_v
-      - 🇫🇷 SS-06 | verified
-      - 🌐 SS-07 | daily_free_v
-      - 🇫🇷 SS-08 | verified
-      - 🌐 SS-09 | daily_free_v
+      - 🇫🇷 SS-04 | verified
+      - 🇫🇷 SS-05 | verified
+      - 🇫🇷 SS-06 | pool
+      - 🇫🇷 SS-07 | pool
+      - 🇫🇷 SS-08 | pool
+      - 🇫🇷 SS-09 | verified
       - 🇫🇷 SS-10 | verified
       - 🇫🇷 SS-11 | verified
+      - 🇺🇸 VLESS-12 | daily_free_v
+      - 🇩🇪 TROJAN-13 | daily_free_v
+      - 🇫🇷 SS-14 | pool
+      - 🇳🇱 VLESS-15 | daily_free_v
+      - 🇺🇸 HYSTERIA-16 | daily_free_v
+      - 🌐 VLESS-17 | daily_free_v
+      - 🇳🇱 VLESS-18 | daily_free_v
+    url: https://github.com
+    interval: 300
+    tolerance: 50
+    lazy: false
+  - name: 🇺🇸 节点
+    type: url-test
+    proxies:
+      - 🇺🇸 VMESS-01 | daily_free_v
+      - 🇺🇸 TUIC-02 | daily_free_v
+      - 🇺🇸 VLESS-12 | daily_free_v
+      - 🇺🇸 HYSTERIA-16 | daily_free_v
     url: https://github.com
     interval: 300
     tolerance: 50
@@ -146,23 +257,25 @@ proxy-groups:
   - name: 🇫🇷 节点
     type: url-test
     proxies:
-      - 🇫🇷 SS-02 | verified
       - 🇫🇷 SS-03 | verified
-      - 🇫🇷 SS-06 | verified
-      - 🇫🇷 SS-08 | verified
+      - 🇫🇷 SS-04 | verified
+      - 🇫🇷 SS-05 | verified
+      - 🇫🇷 SS-06 | pool
+      - 🇫🇷 SS-07 | pool
+      - 🇫🇷 SS-08 | pool
+      - 🇫🇷 SS-09 | verified
       - 🇫🇷 SS-10 | verified
       - 🇫🇷 SS-11 | verified
+      - 🇫🇷 SS-14 | pool
     url: https://github.com
     interval: 300
     tolerance: 50
     lazy: false
-  - name: 🌐 节点
+  - name: 🇳🇱 节点
     type: url-test
     proxies:
-      - 🌐 SS-04 | daily_free_v
-      - 🌐 SS-05 | daily_free_v
-      - 🌐 SS-07 | daily_free_v
-      - 🌐 SS-09 | daily_free_v
+      - 🇳🇱 VLESS-15 | daily_free_v
+      - 🇳🇱 VLESS-18 | daily_free_v
     url: https://github.com
     interval: 300
     tolerance: 50
@@ -170,24 +283,32 @@ proxy-groups:
   - name: ☑️ 手动切换
     type: select
     proxies:
-      - 🇦🇺 VLESS-01 | verified
-      - 🇫🇷 SS-02 | verified
+      - 🇺🇸 VMESS-01 | daily_free_v
+      - 🇺🇸 TUIC-02 | daily_free_v
       - 🇫🇷 SS-03 | verified
-      - 🌐 SS-04 | daily_free_v
-      - 🌐 SS-05 | daily_free_v
-      - 🇫🇷 SS-06 | verified
-      - 🌐 SS-07 | daily_free_v
-      - 🇫🇷 SS-08 | verified
-      - 🌐 SS-09 | daily_free_v
+      - 🇫🇷 SS-04 | verified
+      - 🇫🇷 SS-05 | verified
+      - 🇫🇷 SS-06 | pool
+      - 🇫🇷 SS-07 | pool
+      - 🇫🇷 SS-08 | pool
+      - 🇫🇷 SS-09 | verified
       - 🇫🇷 SS-10 | verified
       - 🇫🇷 SS-11 | verified
+      - 🇺🇸 VLESS-12 | daily_free_v
+      - 🇩🇪 TROJAN-13 | daily_free_v
+      - 🇫🇷 SS-14 | pool
+      - 🇳🇱 VLESS-15 | daily_free_v
+      - 🇺🇸 HYSTERIA-16 | daily_free_v
+      - 🌐 VLESS-17 | daily_free_v
+      - 🇳🇱 VLESS-18 | daily_free_v
   - name: 🚀 节点选择
     type: select
     proxies:
       - 🛟 兜底直连
       - ♻️ 自动选择
+      - 🇺🇸 节点
       - 🇫🇷 节点
-      - 🌐 节点
+      - 🇳🇱 节点
       - ☑️ 手动切换
   - name: 🤖 OpenAi
     type: select
