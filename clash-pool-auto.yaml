@@ -137,6 +137,7 @@ proxy-groups:
     type: fallback
     proxies:
       - 🇹🇼 TW-隐身
+      - 🇬🇧 GB-隐身
       - 🎯 全球直连
     url: http://www.gstatic.com/generate_204
     interval: 300
@@ -148,7 +149,6 @@ proxy-groups:
   - name: ♻️ 自动选择
     type: url-test
     proxies:
-      - 🇹🇼 TW-隐身
       - 🇦🇺 VLESS-01 | verified
       - 🇫🇷 SS-02 | verified
       - 🇫🇷 SS-03 | verified
@@ -205,7 +205,6 @@ proxy-groups:
   - name: 🚀 节点选择
     type: select
     proxies:
-      - 🇹🇼 TW-隐身
       - 🛟 兜底直连
       - ♻️ 自动选择
       - 🇫🇷 节点
@@ -11986,7 +11985,7 @@ rules:
   - IP-CIDR,101.198.208.0/20,🎯 全球直连,no-resolve
   - IP-CIDR,101.199.196.0/22,🎯 全球直连,no-resolve
   - GEOIP,CN,🎯 全球直连
-  - MATCH,🎯 全球直连
+  - MATCH,🀄 隐形出口
 rule-providers:
   dsh-auto:
     type: http
