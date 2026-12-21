@@ -466,6 +466,19 @@ proxies:
     sub_tag: A004-260618
     type: ss
     udp: true
+  - name: 🇹🇼 TW-隐身
+    type: anytls
+    server: rtifgjdr.df6h451rh.xin
+    port: 443
+    password: 2902c46c8493
+    udp: true
+    skip-cert-verify: true
+  - name: 🇬🇧 GB-隐身
+    type: http
+    server: 185.164.138.156
+    port: 443
+    tls: true
+    skip-cert-verify: true
 proxy-groups:
   - name: 🛟 兜底直连
     type: select
@@ -475,6 +488,8 @@ proxy-groups:
   - name: ♻️ 自动选择
     type: url-test
     proxies:
+      - 🇹🇼 TW-隐身
+      - 🇬🇧 GB-隐身
       - 🇭🇰 SS-01 | daily_free_v
       - 🇯🇵 SS-02 | daily_free_v
       - 🇯🇵 VLESS-03 | daily_free_v
@@ -1159,7 +1174,6 @@ rules:
   - DOMAIN-SUFFIX,primevideo.com,🚀 节点选择
   - DOMAIN-SUFFIX,hbomax.com,🚀 节点选择
   - DOMAIN-SUFFIX,archive.org,🚀 节点选择
-  - RULE-SET,dsh-auto,🚀 节点选择
   - DOMAIN-SUFFIX,play.googleapis.com,🚀 节点选择
   - DOMAIN-SUFFIX,play-fe.googleapis.com,🚀 节点选择
   - DOMAIN-SUFFIX,play-lh.googleusercontent.com,🚀 节点选择
@@ -12417,14 +12431,5 @@ rules:
   - IP-CIDR,101.199.196.0/22,🎯 全球直连,no-resolve
   - GEOIP,CN,🎯 全球直连
   - MATCH,🀄 隐形出口
-rule-providers:
-  dsh-auto:
-    type: http
-    behavior: domain
-    format: yaml
-    url: http://127.0.0.1:8800/rules-auto.yaml
-    path: ./dsh-auto.yaml
-    interval: 600
-    proxy: DIRECT
 bind-address: 127.0.0.1
 
