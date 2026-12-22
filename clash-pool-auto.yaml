@@ -1033,6 +1033,12 @@ rules:
   - IP-CIDR,156.234.255.34/32,🀄 隐形出口,no-resolve
   - IP-CIDR,156.244.72.29/32,🀄 隐形出口,no-resolve
   - IP-CIDR,203.160.54.235/32,🀄 隐形出口,no-resolve
+  - DOMAIN-SUFFIX,botjs.org,🀄 隐形出口
+  - DOMAIN-SUFFIX,jsdevhub.com,🀄 隐形出口
+  - DOMAIN,cdn.usefathom.com,🀄 隐形出口
+  - DOMAIN,api.iconify.design,🀄 隐形出口
+  - DOMAIN,busuanzi.ibruce.info,🀄 隐形出口
+  - DOMAIN,player.bilibili.com,🀄 隐形出口
   # 以下为 pool.yaml 原全量规则
   - DOMAIN-SUFFIX,opencode.ai,🎯 全球直连
   - DOMAIN-KEYWORD,opencode,🎯 全球直连
