@@ -901,17 +901,12 @@ proxy-groups:
   - name: ♻️ 自动选择
     type: url-test
     proxies:
-      - 🇹🇼 TW-隐身
-      - 🇬🇧 GB-隐身
       - ⚡ 🌐 VLESS-01 | au1rxx
       - ⚡ 🌐 VLESS-02 | au1rxx
-      - ⚡ 🌐 VLESS-03 | au1rxx
       - ⚡ 🇮🇪 SS-04 | awesome
       - ⚡ 🇮🇪 SS-05 | awesome
-      - ⚡ 🇬🇧 SS-06 | awesome
       - ⚡ 🇺🇸 VLESS-07 | awesome
       - ⚡ 🇺🇸 VLESS-08 | awesome
-      - ⚡ 🇺🇸 VLESS-09 | awesome
       - ⚡ 🇩🇪 SS-10 | awesome
       - ⚡ 🇧🇷 SS-11 | ermao
       - ⚡ 🇩🇪 VMESS-12 | ermao
@@ -923,15 +918,11 @@ proxy-groups:
       - ⚡ 🇮🇹 VMESS-18 | ermao
       - ⚡ 🇩🇪 VMESS-19 | ermao
       - ⚡ 🇩🇪 VMESS-20 | ermao
-      - ⚡ 🇧🇪 VLESS-21 | freevpns
       - ⚡ 🇧🇪 VLESS-22 | freevpns
-      - ⚡ 🇺🇸 VLESS-23 | freevpns
       - ⚡ 🇸🇬 SS-24 | nomore
       - ⚡ 🇸🇬 VMESS-25 | nomore
       - ⚡ 🇸🇬 VMESS-26 | nomore
-      - ⚡ 🇧🇪 VLESS-27 | freevpns
       - ⚡ 🇩🇪 SS-28 | nomore
-      - ⚡ 🇩🇪 SS-29 | nomore
       - ⚡ 🇩🇪 SS-30 | nomore
       - ⚡ 🇩🇪 SS-31 | nomore
       - ⚡ 🇩🇪 VMESS-32 | nomore
@@ -939,11 +930,8 @@ proxy-groups:
       - ⚡ 🇮🇹 VMESS-34 | nomore
       - ⚡ 🇧🇷 VMESS-35 | nomore
       - ⚡ 🇧🇷 VMESS-36 | nomore
-      - ⚡ 🌐 VLESS-37 | nomore
       - ⚡ 🇳🇱 VLESS-38 | nomore
       - ⚡ 🇧🇪 VLESS-39 | freevpns
-      - ⚡ 🇧🇪 VLESS-40 | freevpns
-      - ⚡ 🇧🇪 VMESS-41 | snakem
       - ⚡ 🇺🇸 VLESS-42 | ripao
       - ⚡ 🇧🇷 SS-43 | snakem
       - ⚡ 🇧🇷 VLESS-44 | snakem
@@ -955,15 +943,12 @@ proxy-groups:
       - ⚡ 🇧🇷 VMESS-50 | snakem
       - ⚡ 🇮🇩 VMESS-51 | snakem
       - ⚡ 🇲🇽 VMESS-52 | snakem
-      - ⚡ 🇦🇺 VLESS-53 | snakem
       - ⚡ 🇯🇵 VLESS-54 | ripao
       - ⚡ 🇸🇬 VLESS-55 | ripao
       - ⚡ 🇧🇷 VMESS-56 | snakem
       - ⚡ 🇱🇹 VMESS-57 | snakem
       - ⚡ 🇳🇴 VMESS-58 | snakem
       - ⚡ 🇸🇪 VLESS-59 | snakem
-      - ⚡ 🇯🇵 VLESS-60 | snakem
-      - ⚡ 🇲🇽 VLESS-61 | snakem
       - ⚡ 🇲🇽 VMESS-62 | snakem
       - ⚡ 🇺🇸 VMESS-63 | snakem
       - ⚡ 🇺🇸 VLESS-64 | snakem
@@ -971,29 +956,21 @@ proxy-groups:
       - ⚡ 🇸🇬 VMESS-66 | snakem
       - ⚡ 🇸🇬 SS-67 | snakem
       - ⚡ 🇸🇬 VLESS-68 | snakem
-      - ⚡ 🇰🇷 HY2-69 | ermao
       - ⚡ 🇺🇸 HY-70 | nomore
       - ⚡ 🇳🇱 HY2-71 | snakem
-      - ⚡ 🇭🇰 HY2-72 | clashfree
-      - ⚡ 🇫🇷 VLESS-73 | v2rayfree
     url: https://www.gstatic.com/generate_204
-    interval: 180
+    interval: 120
     tolerance: 50
     lazy: false
   - name: 🀄 隐形出口
     type: url-test
     proxies:
-      - 🇹🇼 TW-隐身
-      - 🇬🇧 GB-隐身
       - ⚡ 🌐 VLESS-01 | au1rxx
       - ⚡ 🌐 VLESS-02 | au1rxx
-      - ⚡ 🌐 VLESS-03 | au1rxx
       - ⚡ 🇮🇪 SS-04 | awesome
       - ⚡ 🇮🇪 SS-05 | awesome
-      - ⚡ 🇬🇧 SS-06 | awesome
       - ⚡ 🇺🇸 VLESS-07 | awesome
       - ⚡ 🇺🇸 VLESS-08 | awesome
-      - ⚡ 🇺🇸 VLESS-09 | awesome
       - ⚡ 🇩🇪 SS-10 | awesome
       - ⚡ 🇧🇷 SS-11 | ermao
       - ⚡ 🇩🇪 VMESS-12 | ermao
@@ -1004,16 +981,10 @@ proxy-groups:
       - ⚡ 🇩🇪 VMESS-17 | ermao
       - ⚡ 🇮🇹 VMESS-18 | ermao
       - ⚡ 🇩🇪 VMESS-19 | ermao
-      - ⚡ 🇩🇪 VMESS-20 | ermao
-      - ⚡ 🇧🇪 VLESS-21 | freevpns
-      - ⚡ 🇧🇪 VLESS-22 | freevpns
-      - ⚡ 🇺🇸 VLESS-23 | freevpns
       - ⚡ 🇸🇬 SS-24 | nomore
       - ⚡ 🇸🇬 VMESS-25 | nomore
       - ⚡ 🇸🇬 VMESS-26 | nomore
-      - ⚡ 🇧🇪 VLESS-27 | freevpns
       - ⚡ 🇩🇪 SS-28 | nomore
-      - ⚡ 🇩🇪 SS-29 | nomore
       - ⚡ 🇩🇪 SS-30 | nomore
       - ⚡ 🇩🇪 SS-31 | nomore
       - ⚡ 🇩🇪 VMESS-32 | nomore
@@ -1021,11 +992,6 @@ proxy-groups:
       - ⚡ 🇮🇹 VMESS-34 | nomore
       - ⚡ 🇧🇷 VMESS-35 | nomore
       - ⚡ 🇧🇷 VMESS-36 | nomore
-      - ⚡ 🌐 VLESS-37 | nomore
-      - ⚡ 🇳🇱 VLESS-38 | nomore
-      - ⚡ 🇧🇪 VLESS-39 | freevpns
-      - ⚡ 🇧🇪 VLESS-40 | freevpns
-      - ⚡ 🇧🇪 VMESS-41 | snakem
       - ⚡ 🇺🇸 VLESS-42 | ripao
       - ⚡ 🇧🇷 SS-43 | snakem
       - ⚡ 🇧🇷 VLESS-44 | snakem
@@ -1042,24 +1008,16 @@ proxy-groups:
       - ⚡ 🇸🇬 VLESS-55 | ripao
       - ⚡ 🇧🇷 VMESS-56 | snakem
       - ⚡ 🇱🇹 VMESS-57 | snakem
-      - ⚡ 🇳🇴 VMESS-58 | snakem
       - ⚡ 🇸🇪 VLESS-59 | snakem
-      - ⚡ 🇯🇵 VLESS-60 | snakem
-      - ⚡ 🇲🇽 VLESS-61 | snakem
       - ⚡ 🇲🇽 VMESS-62 | snakem
       - ⚡ 🇺🇸 VMESS-63 | snakem
       - ⚡ 🇺🇸 VLESS-64 | snakem
       - ⚡ 🇸🇬 VMESS-65 | snakem
       - ⚡ 🇸🇬 VMESS-66 | snakem
-      - ⚡ 🇸🇬 SS-67 | snakem
-      - ⚡ 🇸🇬 VLESS-68 | snakem
-      - ⚡ 🇰🇷 HY2-69 | ermao
       - ⚡ 🇺🇸 HY-70 | nomore
       - ⚡ 🇳🇱 HY2-71 | snakem
-      - ⚡ 🇭🇰 HY2-72 | clashfree
-      - ⚡ 🇫🇷 VLESS-73 | v2rayfree
     url: https://www.baicifang.cn/front/login
-    interval: 180
+    interval: 120
     tolerance: 50
     lazy: false
   - name: 🛟 兜底直连
