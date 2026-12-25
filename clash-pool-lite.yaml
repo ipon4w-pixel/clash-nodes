@@ -977,7 +977,7 @@ proxy-groups:
       - ⚡ 🇭🇰 HY2-72 | clashfree
       - ⚡ 🇫🇷 VLESS-73 | v2rayfree
     url: https://www.gstatic.com/generate_204
-    interval: 300
+    interval: 180
     tolerance: 50
     lazy: false
   - name: 🀄 隐形出口
@@ -1059,7 +1059,7 @@ proxy-groups:
       - ⚡ 🇭🇰 HY2-72 | clashfree
       - ⚡ 🇫🇷 VLESS-73 | v2rayfree
     url: https://www.baicifang.cn/front/login
-    interval: 300
+    interval: 180
     tolerance: 50
     lazy: false
   - name: 🛟 兜底直连
